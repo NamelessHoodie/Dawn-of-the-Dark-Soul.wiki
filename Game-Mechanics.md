@@ -1,0 +1,1 @@
+List of changes to game mechanics and relevant information.
