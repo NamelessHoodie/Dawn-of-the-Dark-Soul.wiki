@@ -1,1 +1,1 @@
-This is a list of rings changed in this mod and relevant information
+This is a list of rings changed in this mod along with relevant information about them.
