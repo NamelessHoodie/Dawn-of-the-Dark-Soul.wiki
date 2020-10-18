@@ -12,7 +12,8 @@ F
 ***
 G 
 ***
-H 
+H
+* [Hawkhood the Deserter](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Hawkhood-the-Deserter) 
 ***
 I 
 ***
