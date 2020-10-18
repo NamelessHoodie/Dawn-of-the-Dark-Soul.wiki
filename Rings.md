@@ -8,7 +8,8 @@ D
 ***
 E 
 ***
-F 
+F
+* [Farron Ring](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Ring) 
 ***
 G 
 ***
