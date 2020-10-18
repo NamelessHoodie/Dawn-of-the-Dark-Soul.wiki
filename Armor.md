@@ -1,0 +1,1 @@
+This is a list of Armor changed in this mod along with relevant information about them.
