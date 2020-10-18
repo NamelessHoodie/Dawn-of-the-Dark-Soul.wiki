@@ -1,1 +1,1 @@
-This is a list of Spells changed in this mod along with relevant information about them.
+This is a list of Spells changed in this mod.
