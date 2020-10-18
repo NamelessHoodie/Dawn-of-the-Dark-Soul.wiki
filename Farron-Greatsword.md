@@ -1,2 +1,1 @@
-This is an example page.
-yes.
+The Farron Greatsword has been heavily modified in DS3 Dawn Of The Dark Soul. 
