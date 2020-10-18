@@ -6,11 +6,14 @@ B
 ***
 C 
 ***
-D 
+D
+* [Dragonslayer Greataxe](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Dragonslayer-Greataxe) 
 ***
 E 
 ***
-F 
+F
+* [Farron Greatsword](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Greatsword) 
+* [Farron Dagger](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Dagger)
 ***
 G 
 ***
@@ -24,7 +27,8 @@ K
 ***
 L 
 ***
-M 
+M
+* [Moonlight Greatsword](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Moonlight-Greatsword) 
 ***
 N 
 ***
@@ -50,11 +54,6 @@ X
 ***
 Y 
 ***
-Z 
+Z
+* [Zweihander](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Zweihander) 
 ***
-
-* [Farron Greatsword](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Greatsword)
-* [Moonlight Greatsword](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Moonlight-Greatsword)
-* [Farron Dagger](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Dagger)
-* [Zweihander](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Zweihander)
-* [Dragonslayer Greataxe](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Dragonslayer-Greataxe)
