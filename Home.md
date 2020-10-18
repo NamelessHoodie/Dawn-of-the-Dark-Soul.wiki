@@ -1,3 +1,7 @@
+![](https://media.discordapp.net/attachments/754439758142242840/767244548300472360/unknown.png?width=1204&height=677)
+
+***
+
 Welcome to the Dawn of the Dark Soul wiki!
 
 Hello I am NamelessHoodie
