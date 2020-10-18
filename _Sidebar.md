@@ -1,10 +1,8 @@
-1. 1
-1. 2
-1. 3
-1. 4
-1. 5
-1. 6
-1. 7
-1. 8
-1. 9
-1. 1
+* [Home](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki)
+* [Armor](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Armor)
+* [Game Mechanics](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Game-Mechanics)
+* [Goods](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Goods)
+* [NPCs](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/NPCs)
+* [Rings](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Rings)
+* [Spells](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Spells)
+* [Weapons](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Weapons)
