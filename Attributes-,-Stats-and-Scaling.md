@@ -20,7 +20,8 @@ J
 ***
 K 
 ***
-L 
+L
+* [Luck](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Luck) 
 ***
 M 
 ***
