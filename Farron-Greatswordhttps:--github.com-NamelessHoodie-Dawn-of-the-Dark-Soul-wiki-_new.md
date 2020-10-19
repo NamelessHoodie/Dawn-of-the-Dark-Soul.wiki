@@ -6,5 +6,5 @@ The Farron Greatsword is now modified in move set by the Farron Ring.
 
 
   <summary>The Farron Ring's location has been moved, it is now obtained from <details> </summary>
-   <the dead Abyss Watcher in front of the Wolf's Blood Chalice> 
-</details>
+   <p> 
+<the dead Abyss Watcher in front of the Wolf's Blood Chalice>
