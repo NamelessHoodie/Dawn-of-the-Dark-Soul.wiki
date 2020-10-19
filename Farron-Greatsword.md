@@ -4,3 +4,4 @@ The Farron Greatsword now inflicts significantly less damage, and is split betwe
 
 The Farron Greatsword's enhanced moveset is only accessible using the Farron Ring.
 
+[Ingame Description](https://cdn.discordapp.com/attachments/765468517268979752/767882484049379348/unknown.png)
