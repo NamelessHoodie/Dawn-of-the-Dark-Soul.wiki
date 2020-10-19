@@ -2,10 +2,5 @@ The Farron Greatsword has been heavily modified in DS3 Dawn Of The Dark Soul. We
 
 The Farron Greatsword now inflicts significantly less damage, and is split between Fire and Physical. [Unupgraded](https://media.discordapp.net/attachments/765468517268979752/767572467362824232/unknown.png?width=1199&height=674) 
 
-The Farron Greatsword is now modified in move set by the Farron Ring.
+The Farron Greatsword's enhanced moveset is only accessible using the Farron Ring.
 
-
-<details> 
-  <summary>Q:The Farron Ring Has been moved to </summary>
-   <p>A:a corpse inside the Abyss Watcher's Boss Room</p>
-</details>
