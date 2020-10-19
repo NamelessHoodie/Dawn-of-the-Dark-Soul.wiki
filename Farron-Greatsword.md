@@ -4,4 +4,7 @@ The Farron Greatsword now inflicts significantly less damage, and is split betwe
 
 The Farron Greatsword is now modified in moveset by the Farron Ring.
 
-The Farron Ring's location has been moved, it is now obtained from [spoiler]
+The Farron Ring's location has been moved, it is now obtained from <details> 
+  <summary>Q1: What is the best Language in the World? </summary>
+   A1: JavaScript 
+</details>
