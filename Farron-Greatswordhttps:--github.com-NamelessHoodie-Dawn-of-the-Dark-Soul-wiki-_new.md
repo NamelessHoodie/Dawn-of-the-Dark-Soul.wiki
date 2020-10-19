@@ -6,6 +6,6 @@ The Farron Greatsword is now modified in move set by the Farron Ring.
 
 
 <details> 
-  <summary>The Farron Ring Has been moved to </summary>
-   <p>a corpse inside the Abyss Watcher's Boss Room</p>
+  <summary>Q:The Farron Ring Has been moved to </summary>
+   <p>A:a corpse inside the Abyss Watcher's Boss Room</p>
 </details>
