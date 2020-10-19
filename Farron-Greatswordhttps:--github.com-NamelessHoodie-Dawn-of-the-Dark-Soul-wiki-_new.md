@@ -5,6 +5,7 @@ The Farron Greatsword now inflicts significantly less damage, and is split betwe
 The Farron Greatsword is now modified in move set by the Farron Ring.
 
 
-  <summary>The Farron Ring's location has been moved, it is now obtained from <details> </summary>
-   <the dead Abyss Watcher in front of the Wolf's Blood Chalice> 
+<details> 
+  <summary>The Farron Ring Has been moved to </summary>
+   <p>a corpse inside the Abyss Watcher's Boss Room</p>
 </details>
