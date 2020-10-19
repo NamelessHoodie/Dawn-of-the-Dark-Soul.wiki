@@ -55,5 +55,5 @@ X
 Y 
 ***
 Z
-* [Zweihander](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Zweihander) 
+* [Zweihänder](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Zweihänder) 
 ***
