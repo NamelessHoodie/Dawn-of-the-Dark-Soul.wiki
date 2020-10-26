@@ -12,7 +12,7 @@ This is the wiki for the Dark souls 3 mod “Dawn of the Dark Soul”.
 
 This is the mod’s discord server if you need help or would just like to chat^^
 
-[Dawn of the Dark Soul - Discord Server](https://discord.gg/bsWvmv)
+[Dawn of the Dark Soul - Discord Server](https://discord.com/invite/5x4zfD2)
 
 Dawn of the Dark Soul is a mod focused around overhaul of the original game, my main goal is adding features without damaging the lore or balance.
 
