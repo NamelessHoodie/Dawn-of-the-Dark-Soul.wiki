@@ -1,1 +1,1 @@
-Hawkwood now gives the Farron Dagger when you defeat the Abyss Watchers.
+Upon the defeat of the Abyss Watchers of the Farron Legion, Hawkwood The Deserter now gives the [Farron  Dagger](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Dagger) instead've the [Farron Ring](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Ring). 
