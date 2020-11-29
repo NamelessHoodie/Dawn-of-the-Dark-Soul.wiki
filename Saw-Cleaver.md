@@ -4,9 +4,9 @@ The Saw/Untricked form hits quickly and derives most of its damage from bleed, m
 
 The Cleaver/Tricked form has a slower, almost pendular horizontal swing pattern which inflicts significant damage even without accounting bleed. Its weapon art is a grating uppercut that inflicts massive poise damage, especially against shields. 
 
-Saw Cleaver is fully infusable, but not buffable. 
+Saw Cleaver is fully infusible, but not buffable. 
 
-[Saw Cleaver Stat Requirements](https://media.discordapp.net/attachments/765468517268979752/782584429675151390/unknown.png?width=1205&height=678)
+![Saw Cleaver Stat Requirements](https://media.discordapp.net/attachments/765468517268979752/782584429675151390/unknown.png?width=1205&height=678)
 
 Description: A clever tool invented by a worker of the Undead Settlement, excels in the dismantling of bodies.
 After the Settlement's fall to Hollowing, this multitool came into use as an improvised weapon.
