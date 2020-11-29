@@ -1,6 +1,6 @@
-The Saw Cleaver is a weapon originating from Bloodborne, reimagined in Dawn Of The Dark Soul. We have given it a new moveset, seen [video goes here]. 
 
-The Saw/Untricked form hits quickly and derives most of its damage from bleed, most of its moveset is formed of quick slashes. Its untricked weapon art is a spin slash, when upgraded this spin slash easily bleeds out most targets. 
+
+The Saw/Untricked form hits quickly and derives most of its damage from bleed, most of its moveset is formed of quick slashes. Its untricked weapon art is a spin slash, when upgraded this spin slash easily bleeds out most targets.  [moveset video goes here]
 
 The Cleaver/Tricked form has a slower, almost pendular horizontal swing pattern which inflicts significant damage even without accounting bleed. Its weapon art is a grating uppercut that inflicts massive poise damage, especially against shields. 
 
