@@ -6,7 +6,7 @@ The Cleaver/Tricked form has a slower, almost pendular horizontal swing pattern 
 
 Saw Cleaver is fully infusible, but not buffable. 
 
-![Saw Cleaver Stat Requirements](https://media.discordapp.net/attachments/765468517268979752/782584429675151390/unknown.png?width=1205&height=678)
+![Saw Cleaver Stat Requirements](https://cdn.discordapp.com/attachments/765468517268979752/782597943051681812/unknown.png)
 
 Description: A clever tool invented by a worker of the Undead Settlement, excels in the dismantling of bodies.
 After the Settlement's fall to Hollowing, this multitool came into use as an improvised weapon.
