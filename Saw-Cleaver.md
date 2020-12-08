@@ -14,7 +14,8 @@ Unsurprisingly, it proves highly effective in this role.
 The Saw form of the weapon easily rends flesh into ribbons and the Cleaver form can remove limbs with terrifying rapidity.
 This multi-tool has been aptly dubbed Saw Cleaver, a name encapsulating its function.
 <details>
-<summary>Spoiler warning</summary>
-spoiler test
+<summary>Spoiler - Weapon location</summary>
+The weapon is found in the Undead settlement hidden inside a chest in the torture room.
+FYI - Near the place where you find the Warriors of Sunlight covenant item.
 </details>
 
