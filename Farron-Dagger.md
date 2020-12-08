@@ -1,5 +1,6 @@
 The Farron Dagger is a new weapon added in DS3: Dawn of The Dark Soul. It has a new moveset, seen [here.](https://youtu.be/-kFbSspWS1g)
-The weapon posesses a standard dagger moveset, it's Weapon Art is Parry. FYI it is 6 late parry frames. 
+The weapon posesses a standard dagger moveset... With the exception, it can both Attack and Parry in the off hand.
+It's Weapon Art is Parry. FYI it is 6 late parry frames. 
 <details>
 <summary>Spoiler - Ingame Description</summary>
 
