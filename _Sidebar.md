@@ -4,6 +4,7 @@
 * [Weapons](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Weapons)
 * [Spells](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Spells)
 * [Rings](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Rings)
+* [Starting classes](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Classes)
 ***
 * [Goods](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Goods)
 ***
