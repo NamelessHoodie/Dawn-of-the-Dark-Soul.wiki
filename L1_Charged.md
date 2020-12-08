@@ -1,4 +1,4 @@
-In some cases, charging your L1 while in 2 handed mode, will allow you to execute a charge attack.
+In some cases, charging your L1 (Keep Right click pressed for mouse users) while in 2 handed mode, will allow you to execute a charge attack.
 
 Weapons that posess a charge L1:
 
