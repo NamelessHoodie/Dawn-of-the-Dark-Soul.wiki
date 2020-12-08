@@ -12,3 +12,10 @@ This is the ingame description:
 
     WA: Parry
     Deflect an attack when timed properly and follow up with a critical hit.
+
+<summary>Spoiler - Weapon location</summary>
+This Weapon is given to you by [Hawkhood the Deserter](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Hawkhood-the-Deserter)
+after defeating the Abyss Watchers, you might also need to defeat the greatwood tree.
+
+![](https://cdn.discordapp.com/attachments/765468517268979752/785938034801377300/unknown.png)
+</details>
