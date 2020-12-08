@@ -21,6 +21,7 @@ FYI - Near the place where you find the Warriors of Sunlight covenant item.
 ***
 
 Here is a picture of it:
+
 ![](https://cdn.discordapp.com/attachments/765468517268979752/785938034801377300/unknown.png)
 </details>
 
