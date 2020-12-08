@@ -40,7 +40,8 @@ Q
 ***
 R 
 ***
-S 
+S
+* [Saw Cleaver](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Saw-Cleaver) 
 ***
 T 
 ***
