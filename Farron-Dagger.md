@@ -2,6 +2,8 @@ The Farron Dagger is a new weapon added in DS3: Dawn of The Dark Soul. It has a 
 
 The model is new, it has a dagger moveset and parry weapon art.
 This is the ingame description:
+<details>
+<summary>Spoiler - Ingame Description</summary>
 
     A large dagger of the Undead Legion resembling a wolf claw. 
     A symbol of gratitude from the deserter for putting his old comrades to rest.
@@ -12,6 +14,7 @@ This is the ingame description:
     WA: Parry
     Deflect an attack when timed properly and follow up with a critical hit.
 
+</details>
 <details>
 <summary>Spoiler - Weapon location</summary>
 
