@@ -15,4 +15,4 @@ Nameless Knight Set
 
 Aesthetic:
 
-![](https://cdn.discordapp.com/attachments/765468517268979752/785929888762036224/unknown.png)
+![](https://cdn.discordapp.com/attachments/765468517268979752/785947711940722718/unknown.png)
