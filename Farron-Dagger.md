@@ -14,7 +14,9 @@ This is the ingame description:
     Deflect an attack when timed properly and follow up with a critical hit.
 <details>
 <summary>Spoiler - Weapon location</summary>
-This Weapon is given to you by [Hawkhood](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Hawkhood-the-Deserter)
+This Weapon is given to you by 
+
+[Hawkhood](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Hawkhood-the-Deserter)
 
 after defeating the Abyss Watchers, you might also need to defeat the greatwood tree.
 
