@@ -1,7 +1,7 @@
 The Farron Dagger is a new weapon added in DS3: Dawn of The Dark Soul. It has a new moveset, seen [here.](https://youtu.be/-kFbSspWS1g)
 
 The model is new, it has a dagger moveset and parry weapon art.
-
+[re](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Hawkhood-the-Deserter)
 This is the ingame description:
 
     A large dagger of the Undead Legion resembling a wolf claw. 
@@ -14,7 +14,7 @@ This is the ingame description:
     Deflect an attack when timed properly and follow up with a critical hit.
 <details>
 <summary>Spoiler - Weapon location</summary>
-This Weapon is given to you by ([Hawkhood the Deserter](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Hawkhood-the-Deserter))
+This Weapon is given to you by [Hawkhood](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Hawkhood-the-Deserter)
 
 after defeating the Abyss Watchers, you might also need to defeat the greatwood tree.
 
