@@ -10,4 +10,5 @@ Ammunition: 99x Feathered Arrows
 Armor: Hard Leather Set, Standard Helmet
 
 Aesthetic:
+
 ![](https://cdn.discordapp.com/attachments/765468517268979752/785968393614131220/unknown.png)
