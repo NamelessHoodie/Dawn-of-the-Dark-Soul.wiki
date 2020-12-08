@@ -11,4 +11,4 @@ Armor: Hard Leather Set, Standard Helmet
 
 Aesthetic:
 
-![](https://cdn.discordapp.com/attachments/765468517268979752/785968393614131220/unknown.png)
+![](https://cdn.discordapp.com/attachments/765468517268979752/785968871562674206/unknown.png)
