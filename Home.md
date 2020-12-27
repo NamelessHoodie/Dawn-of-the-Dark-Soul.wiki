@@ -16,4 +16,4 @@ This is the mod’s discord server if you need help or would just like to chat^^
 
 Dawn of the Dark Soul is a mod focused around overhaul of the original game, my main goal is adding features without damaging the lore or balance.
 
-New Weapons, Movesets, Spells, NPC quests, Armors, Map edits, and whatever else. hello
+New Weapons, Movesets, Spells, NPC quests, Armors, Map edits, and whatever else.
