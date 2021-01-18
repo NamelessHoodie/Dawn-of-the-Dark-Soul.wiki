@@ -12,7 +12,6 @@ D
 E 
 ***
 F
-* [Farron Greatsword](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Greatsword) 
 * [Farron Dagger](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Dagger)
 ***
 G 
@@ -50,6 +49,7 @@ U
 V 
 ***
 W 
+* [Farron Greatsword](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Greatsword) 
 ***
 X 
 ***
