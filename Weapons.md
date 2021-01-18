@@ -49,7 +49,7 @@ U
 V 
 ***
 W 
-* [Farron Greatsword](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Greatsword) 
+* [Wolf's Blood Greatsword](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Greatsword) 
 ***
 X 
 ***
