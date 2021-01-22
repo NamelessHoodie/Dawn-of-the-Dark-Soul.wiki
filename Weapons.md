@@ -13,7 +13,7 @@ E
 ***
 F
 * [Farron Dagger](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Dagger)
-* [Farron Greatsword(https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Greatsword)
+* [Farron Greatsword](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Farron-Greatsword)
 ***
 G 
 ***
