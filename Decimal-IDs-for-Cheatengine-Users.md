@@ -7,14 +7,9 @@ will open, click DARK SOULS III. Keep addresses code list if that pops up for yo
 <details>
 <summary>Spoiler - Ingame Description</summary>
 
-    A clever tool invented by a worker of the Undead Settlement, excels in the dismantling of bodies.
-    After the Settlement's fall to Hollowing, this multitool came into use as an improvised weapon.
-    Unsurprisingly, it proves highly effective in this role.
-    The Saw form of the weapon easily rends flesh into ribbons and the Cleaver form can remove limbs with terrifying rapidity.
-    This multi-tool has been aptly dubbed Saw Cleaver, a name encapsulating its function.
+![bunch of letters under value](https://cdn.discordapp.com/attachments/765468517268979752/812314977783382046/unknown.png)
 
 </details>
-![bunch of letters under value](https://cdn.discordapp.com/attachments/765468517268979752/812314977783382046/unknown.png)
 <details>
   Simply paste the new ID into the pop window and give it an OK. Make sure your Item ID (decimal) box is checked, and then click the spawn item box. It will near-instantly uncheck itself and you will find the item within your inventory. 
 
