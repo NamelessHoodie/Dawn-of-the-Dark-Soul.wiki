@@ -11,6 +11,7 @@ will open, click DARK SOULS III. Keep addresses code list if that pops up for yo
 
 </details>
 <details>
+
   Simply paste the new ID into the pop window and give it an OK. Make sure your Item ID (decimal) box is checked, and then click the spawn item box. It will near-instantly uncheck itself and you will find the item within your inventory. 
 
 Goods: 
