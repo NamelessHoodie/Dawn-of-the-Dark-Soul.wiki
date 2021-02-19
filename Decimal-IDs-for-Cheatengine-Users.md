@@ -5,7 +5,7 @@ In order to use CheatEngine with Dawn of The Dark Soul, you must download the fo
 will open, click DARK SOULS III. Keep addresses code list if that pops up for you. Then, click the box on the left of Open, then do the same on Helpers, then on ItemGib. Once you are in ItemGib, enter the Decimal ID of the item you want into the value box by double-clicking on the
 
 <details>
-<summary>Spoiler - Ingame Description</summary>
+<summary>Cheat Engine Page</summary>
 
 ![bunch of letters under value](https://cdn.discordapp.com/attachments/765468517268979752/812314977783382046/unknown.png)
 
