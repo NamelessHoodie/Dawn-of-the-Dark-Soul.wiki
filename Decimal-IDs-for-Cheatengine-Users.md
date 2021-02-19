@@ -1,11 +1,10 @@
 Basic Instructions:
 
 In order to use CheatEngine with Dawn of The Dark Soul, you must download the following [CheatEngine Table](https://github.com/igromanru/Dark-Souls-III-Cheat-Engine-Guide). Once this is installed, start your game and the table, get into a character, and click this 
-
 <details>
-<summary>SPOILER TEXT</summary>
+<summary>BUTTON-Spoiler-Text</summary>
 
-![Your Mom Is a WHORE](https://cdn.discordapp.com/attachments/765468517268979752/812313982903255110/unknown.png)
+![Anything works here](https://cdn.discordapp.com/attachments/765468517268979752/812313982903255110/unknown.png)
 
 </details>
 <details>
