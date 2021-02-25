@@ -6,4 +6,3 @@ The Hexing Urn is a consumable item added in Dawn of The Dark Soul. Throwable li
 The hexing urn is obtainable from the Shrine Handmaid after giving her the [Grave Warden's Ashes](https://darksouls3.wiki.fextralife.com/Grave+Warden's+Ashes)
 
 </details>
-***
