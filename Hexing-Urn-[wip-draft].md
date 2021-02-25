@@ -1,1 +1,0 @@
-The Hexing Urn is a consumable item added in Dawn of The Dark Soul. Throwable like firebombs, the urn shatters on contact with the ground, producing twin pursuing humanities. These humanities travel slowly and relentlessly toward the enemy. 
