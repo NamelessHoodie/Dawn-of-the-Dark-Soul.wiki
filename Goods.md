@@ -14,6 +14,8 @@ G
 ***
 H 
 ***
+https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Hexing-Urn
+***
 I 
 ***
 J 
