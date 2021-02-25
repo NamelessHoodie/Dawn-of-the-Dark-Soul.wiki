@@ -12,6 +12,7 @@
 * [Game Mechanics](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Game-Mechanics)
 * [NPCs](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/NPCs)
 * [Attributes, Stats and Scaling](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Attributes-,-Stats-and-Scaling)
+***
 
 
 
