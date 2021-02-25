@@ -7,4 +7,4 @@ The hexing urn is obtainable from the Shrine Handmaid after giving her the [Grav
 </details>
 ***
 
-[a](https://darksouls3.wiki.fextralife.com/Grave+Warden's+Ashes)
+[Grave Warden's Ashes](https://darksouls3.wiki.fextralife.com/Grave+Warden's+Ashes)
