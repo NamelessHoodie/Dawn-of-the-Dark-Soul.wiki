@@ -6,11 +6,11 @@
 
 (Is/Not Infusable/Buffable)
 
-![Stat Requirements](IMG-LINK)
+![Stat Requirements](https://lh3.googleusercontent.com/FyO6MoJoBR8pBnWZSUB3R-wtsXY9kbgjEfkA4iIXDG2YCGCwkHA6JR_LutG6CVKYym8f-T3Cnp1cKFf4HyZoM6gB-u8uE44mP8uBnL4JH6JmDp17tiBbpgf2VTkbcypz4pMiKLsd=w2400)
 
 <details>
 <summary>Spoiler - Ingame Description</summary>
-Description
+![](https://lh3.googleusercontent.com/sXpX68JwbM0nw10JXz4JiECpm5CfVjllQ2bENpCyPXf-_W-aTwOTcoqOkE6UUH8RGS4FFZJfd60Aq1p0P0DQjCjKzol9hr6RKe6n3k1pFUNraWEINywlbRleZq4XrI2F6g8NYVVu=w2400)
 
 </details>
 <details>
