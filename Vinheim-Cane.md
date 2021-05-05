@@ -12,7 +12,7 @@ The weapon is infusable, but not buffable, because it is a trick weapon.
 
 <details>
 <summary>Spoiler - Ingame Description</summary>
-(https://lh3.googleusercontent.com/sXpX68JwbM0nw10JXz4JiECpm5CfVjllQ2bENpCyPXf-_W-aTwOTcoqOkE6UUH8RGS4FFZJfd60Aq1p0P0DQjCjKzol9hr6RKe6n3k1pFUNraWEINywlbRleZq4XrI2F6g8NYVVu=w2400)
+!(https://lh3.googleusercontent.com/sXpX68JwbM0nw10JXz4JiECpm5CfVjllQ2bENpCyPXf-_W-aTwOTcoqOkE6UUH8RGS4FFZJfd60Aq1p0P0DQjCjKzol9hr6RKe6n3k1pFUNraWEINywlbRleZq4XrI2F6g8NYVVu=w2400)
 
 </details>
 <details>
