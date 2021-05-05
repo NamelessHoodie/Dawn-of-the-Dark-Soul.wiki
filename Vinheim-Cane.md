@@ -8,7 +8,7 @@ In the tricked form, the cane becomes a viscious metal whip. This is where the b
 
 The weapon is infusable, but not buffable, because it is a trick weapon.
 
-![Stat Requirements](https://cdn.discordapp.com/attachments/765468517268979752/838962511679324210/unknown.png)
+![Stat Requirements](https://lh3.googleusercontent.com/FyO6MoJoBR8pBnWZSUB3R-wtsXY9kbgjEfkA4iIXDG2YCGCwkHA6JR_LutG6CVKYym8f-T3Cnp1cKFf4HyZoM6gB-u8uE44mP8uBnL4JH6JmDp17tiBbpgf2VTkbcypz4pMiKLsd=w2400)
 
 <details>
 <summary>Spoiler - Ingame Description</summary>
