@@ -48,6 +48,7 @@ T
 U 
 ***
 V 
+* [Vinheim Cane](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Vinheim-Cane)
 ***
 W 
 * [Wolf Blood Greatsword](https://github.com/NamelessHoodie/Dawn-of-the-Dark-Soul/wiki/Wolf's-Blood-Greatsword) 
