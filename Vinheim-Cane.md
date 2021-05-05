@@ -21,9 +21,10 @@ Location
 
 ***
 
-Here is a picture of it:
+Found by either killing Orbeck of Vinheim or on his body in the Grand Archives after defeating the Twin Princes and completing his questline.
 
-![](IMG-LINK)
+
+
 </details>
 
 
